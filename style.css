@@ -1,0 +1,79 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0F172A;
+    color: aliceblue;
+    height: 100vb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.contuner{
+    background-color: #020617;
+    /* height: 300px; */
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+.guess{
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 200px;
+}
+
+.guess1{
+     padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #22C55E;
+    margin: 10px;
+    cursor: pointer;
+
+}
+.guess1:hover{
+    background-color: #16A34A;
+}
+
+#attemptsBtn {
+  background: #1e293b;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: default;
+  margin-top: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
